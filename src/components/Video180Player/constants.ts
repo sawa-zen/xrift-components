@@ -1,0 +1,8 @@
+export const DEFAULT_RADIUS = 500
+export const DEFAULT_SEGMENTS = 64
+export const DEFAULT_PORTAL_RADIUS = 2
+export const DEFAULT_PORTAL_SEGMENTS = 64
+export const DEFAULT_AUTO_PAUSE_DISTANCE = 12
+export const DEFAULT_AUTO_RESUME_DISTANCE = 8
+export const DEFAULT_PLACEHOLDER_COLOR = '#000000'
+export const DEFAULT_BACK_COLOR = '#bb99cc'

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "xrift-sdk": {
+      "source": "WebXR-JP/xrift-skills",
+      "sourceType": "github",
+      "skillPath": "skills/xrift-sdk/SKILL.md",
+      "computedHash": "2c9b5060dc32728f94a24df7663cdb521f8d320cdee031972334b714058c9612"
+    },
+    "xrift-world": {
+      "source": "WebXR-JP/xrift-skills",
+      "sourceType": "github",
+      "skillPath": "skills/xrift-world/SKILL.md",
+      "computedHash": "032c30a0d3f752eaa83c2cc2d8c22e16069621c9b06d343205c2c837be4151ba"
+    }
+  }
+}
